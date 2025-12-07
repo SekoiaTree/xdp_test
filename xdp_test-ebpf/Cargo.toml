@@ -1,0 +1,17 @@
+[package]
+name = "xdp_test-ebpf"
+version = "0.1.0"
+edition.workspace = true
+
+[dependencies]
+xdp_test-common = { path = "../xdp_test-common" }
+
+aya-ebpf = { workspace = true }
+aya-log-ebpf = { workspace = true }
+
+[build-dependencies]
+which = { workspace = true }
+
+[[bin]]
+name = "xdp_test"
+path = "src/main.rs"

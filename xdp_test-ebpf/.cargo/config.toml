@@ -1,0 +1,2 @@
+[build]
+rustflags = "-C link-arg=--btf -C link-arg=--disable-memory-builtins -C link-arg=--dump-module -C link-arg=/tmp/kyms -C link-arg=--log-file -C link-arg=/tmp/kyms/log.txt -C link-arg=--log-level=debug"
